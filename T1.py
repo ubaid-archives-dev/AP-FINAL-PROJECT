@@ -1,0 +1,12 @@
+import tkinter as tk
+root = tk.Tk()
+root.title("LIBRARY LOAN APP")
+root.geometry("400x260+80+60")
+root.configure(bg="#edf4ef")
+root.resizable(True, False)
+child = tk.Toplevel(root)
+child.title("LOAN DETAILS")
+child.protocol("WM_DELETE_WINDOW", child.destroy)
+child.geometry("400x260+80+60")
+child.protocol("WM_DELETE_WINDOW", root.destroy)
+root.mainloop()
