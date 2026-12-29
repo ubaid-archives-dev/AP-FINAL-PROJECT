@@ -1,0 +1,16 @@
+book_id,title,author,status
+B-001,Introduction to Algorithms,Thomas H. Cormen,Available
+B-002,Clean Code,Robert C. Martin,Loaned
+B-003,Python Crash Course,Eric Matthes,Available
+B-004,Database System Concepts,Abraham Silberschatz,Available
+B-005,Operating System Concepts,Peter B. Galvin,Loaned
+B-006,Computer Networking,James F. Kurose,Available
+B-007,Artificial Intelligence: A Modern Approach,Stuart Russell,Loaned
+B-008,Software Engineering: A Practitioner's Approach,Roger S. Pressman,Available
+B-009,Discrete Mathematics and Its Applications,Kenneth H. Rosen,Available
+B-010,Computer Organization and Design,David A. Patterson,Loaned
+B-011,Design Patterns,Erich Gamma,Available
+B-012,Automate the Boring Stuff with Python,Al Sweigart,Available
+B-013,Data Science from Scratch,Joel Grus,Loaned
+B-014,Eloquent JavaScript,Marijn Haverbeke,Available
+B-015,The Pragmatic Programmer,Andrew Hunt,Available

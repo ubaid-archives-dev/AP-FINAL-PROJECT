@@ -1,0 +1,5 @@
+id,copy,member,subject,date,status
+L-001,B-001,M-101,Algorithms,2026-12-30,Active
+L-002,B-002,M-102,Software Eng,2026-12-30,Active
+L-003,B-003,M-103,Python,2026-12-30,Returned
+L-004,B-004,M-104,Databases,2026-12-28,Active
